@@ -1,0 +1,10 @@
+module_config {
+  module_library : "/opt/apollo/neo/lib/libbenchmark_point_cloud_reader_component.so"
+  components {
+    class_name : "BenchmarkPointCloudReaderComponent"
+    config {
+      name : "benchmark_point_cloud_reader_1"
+      config_file_path: "/apollo/modules/rslidar/conf/benchmark_point_cloud_reader.pb.txt"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+camera_id: 1
+label: "point_cloud_reader_1"
+channel: "/apollo/sensor/rslidar/up/PointCloud2"
+feedback_channel: "/benchmark/feedback/point_cloud_1"
+output_file_path: "/rslidar/data/record/reader_1.txt"
+delay_time: 4
+test_count: 1000

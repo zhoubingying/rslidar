@@ -1,0 +1,13 @@
+module_config {
+  module_library : "/opt/apollo/neo/lib/librslidar_component.so"
+  components {
+    class_name : "RsComponent"
+    config {
+      name : "rslidar"
+      config_file_path: "/apollo/modules/rslidar/conf/rslidar.pb.txt"
+      readers {
+        channel: "/apollo/test"
+      }
+    }
+  }
+}

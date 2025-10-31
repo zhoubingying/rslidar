@@ -1,0 +1,8 @@
+<cyber>
+  <module>
+    <name>driver</name>
+    <dag_conf>modules/rslidar/dag/rslidar.dag</dag_conf>
+    <dag_conf>component/image_driver/dag/image_publisher.dag</dag_conf>
+    <process_name>driver</process_name>
+  </module>
+</cyber>

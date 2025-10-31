@@ -1,0 +1,7 @@
+<cyber>
+  <module>
+    <name>benchmark_point_cloud_reader</name>
+    <dag_conf>/apollo/modules/rslidar/dag/benchmark_point_cloud_reader.dag</dag_conf>
+    <process_name>benchmark_point_cloud_reader</process_name>
+  </module>
+</cyber>
